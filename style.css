@@ -1,0 +1,39 @@
+ body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .player {
+            padding: 30px;
+            border-radius: 15px;
+            width: 300px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .cover {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .controls {
+            margin-top: 20px;
+        }
+
+        button {
+            background: #333;
+            border: none;
+            color: white;
+            font-size: 16px;
+            margin: 5px;
+            padding: 12px 20px;
+            border-radius: 25px
+        }
